@@ -1,0 +1,58 @@
+
+.titulo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 20%;
+}
+ion-label{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:#fff;
+}
+ion-input{
+    border-bottom: 2px solid #bebebe;
+    width: 70%;
+    margin-top: 15px;
+}
+h1{
+    font-size: 40px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    
+}
+ion-button{
+    --border-radius: 15px;
+    width: 200px;  
+     display: block;    
+     margin: 0 auto; 
+     margin-top: 30px; 
+}
+p{
+    text-align: center;
+    margin-top: 30px;
+}
+.facebook {  
+    margin: 8px auto;           
+    width: 180px;         
+    --border-radius: 20px;
+    --background: #3b5998;
+    color: #fff ;        
+}
+
+.twitter {            
+     width: 180px; 
+     margin: 8px auto;       
+    --border-radius: 20px;
+  --background: #1da1f2;
+  color: #fff;
+}
+
+.google {               
+  width: 180px;  
+  margin: 8px auto;         
+    --border-radius: 20px;
+  --background: #db4437;
+  color: #fff;
+}
